@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ali Mohamed</title>
+  <meta name="description" content="Ali Mohamed — third-year Math and Statistics student at the University of Toronto.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply saved/system theme before paint to avoid a flash.
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+
+<body>
+  <main class="wrap">
+    <header class="nav">
+      <nav>
+        <a href="#projects">projects</a>
+        <a href="https://substack.com/@alimxhamed" target="_blank" rel="noopener">substack</a>
+        <a href="https://github.com/alimxhamed4813" target="_blank" rel="noopener">github</a>
+        <a href="resume.pdf" target="_blank" rel="noopener">resume</a>
+      </nav>
+      <button id="theme" class="theme" type="button" aria-label="Toggle dark mode"></button>
+    </header>
+
+    <section class="intro">
+      <h1>Hi, I'm <span id="typed" data-text="Ali"></span><span class="cursor" aria-hidden="true">|</span></h1>
+      <p class="bio">Math and Statistics student at UofT, interested in Bayesian modelling and putting statistics to
+        work in real systems.</p>
+    </section>
+
+    <section>
+      <h2>About Me</h2>
+      <ul class="about">
+        <li>Third-year Math and Statistics student at the University of Toronto.</li>
+        <li>
+          <div>I'm interested in:
+            <ul class="interests">
+              <li>Bayesian methods and Gaussian processes</li>
+              <li>Deep generative models</li>
+              <li>Continual learning</li>
+              <li>Numerical methods</li>
+            </ul>
+          </div>
+        </li>
+        <li>I worked for more than a year as a Data Science and AI intern in the AEC industry. Now I'm building the
+          go-to document intelligence platform for MTO contractors.</li>
+        <li>In my free time I love keeping up with MMA, basketball, history and geopolitics.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="rows">
+        <a class="row" href="https://trytol.ca/" target="_blank" rel="noopener">
+          <span class="logo"><img src="assets/tolai.png" alt="" loading="lazy"></span>
+          <span class="body">
+            <span class="title">TolAI</span>
+            <span class="sub">Founder · Document intelligence for Ontario MTO contractors</span>
+          </span>
+          <span class="date">Present</span>
+        </a>
+        <a class="row" href="https://www.millergroup.ca" target="_blank" rel="noopener">
+          <span class="logo"><img src="assets/miller.svg" alt="" loading="lazy"></span>
+          <span class="body">
+            <span class="title">The Miller Group</span>
+            <span class="sub">Data Science Intern</span>
+          </span>
+          <span class="date">May 2025 – Aug 2026</span>
+        </a>
+        <a class="row" href="https://energytransform.ca/" target="_blank" rel="noopener">
+          <span class="logo"><img src="assets/ccet.png" alt="" loading="lazy"></span>
+          <span class="body">
+            <span class="title">Centre for Community Energy Transformation</span>
+            <span class="sub">Research Data Analyst</span>
+          </span>
+          <span class="date">Sep 2024 – Mar 2025</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="rows">
+        <a class="row" href="https://github.com/alimxhamed4813/ScotiaBank-Competition-Team-23" target="_blank"
+          rel="noopener">
+          <span class="logo"><img src="assets/scotiabank.png" alt="" loading="lazy"></span>
+          <span class="body">
+            <span class="title">Anti-Money Laundering AI System</span>
+            <span class="sub">UofT × Scotiabank Hackathon</span>
+          </span>
+          <span class="date">2nd of 90+ teams</span>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="rows">
+        <div class="row">
+          <span class="logo"><img src="assets/uoft.svg" alt="" loading="lazy"></span>
+          <span class="body">
+            <span class="title">University of Toronto</span>
+            <span class="sub">HBSc, Applied Statistics &amp; Mathematical Sciences; Minor in Computer Science</span>
+          </span>
+          <span class="date">Expected Jun 2028</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Connect</h2>
+      <div class="links">
+        <a href="mailto:alimohamed.mohamed@mail.utoronto.ca">email</a>
+        <a href="https://github.com/alimxhamed4813" target="_blank" rel="noopener">github</a>
+        <a href="https://linkedin.com/in/ali-mohamed-b5b095286" target="_blank" rel="noopener">linkedin</a>
+        <a href="https://substack.com/@alimxhamed" target="_blank" rel="noopener">substack</a>
+      </div>
+    </section>
+
+    <footer>© 2026 Ali Mohamed</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>
